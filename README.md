@@ -1,12 +1,12 @@
 # College Athletics Website Directory
 
-A searchable directory of 1,300+ college athletics websites across NCAA Division I, II, III, and NAIA. Filter by state, association, and conference. Live at [directory.chrissabato.com](https://directory.chrissabato.com).
+A searchable directory of 1,250+ college athletics websites across NCAA Division I, II, III, and NAIA. Filter by state, association, and conference. Live at [directory.chrissabato.com](https://directory.chrissabato.com).
 
 ## Features
 
 - **Search** with autocomplete — shows school name, association, conference, and location
 - **Filter** by state, association (NCAA DI/DII/DIII, NAIA), and conference
-- **1,319 schools** with direct links to their athletics websites
+- **1,278 schools** with direct links to their athletics websites
 - **Chrome extension** for searching from your browser toolbar
 - **Report an issue** form — submissions go to the [Feedback](https://feedback.chrissabato.com/docs.php) dashboard
 

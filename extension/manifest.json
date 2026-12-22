@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "College Athletics Website Directory",
   "short_name": "Athletics Dir",
-  "description": "Search and instantly navigate to 1,300+ college athletics websites across NCAA Division I, II, III, and NAIA.",
+  "description": "Search and instantly navigate to 1,250+ college athletics websites across NCAA Division I, II, III, and NAIA.",
   "version": "1.3",
   "action": {
     "default_popup": "popup.html",

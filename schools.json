@@ -49,7 +49,7 @@
     "name": "Alfred State College",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "Allegheny Mountain Collegiate Conference",
+    "conference": "State University of New York Athletic Conference",
     "url": "https://alfredstateathletics.com/",
     "city": "Alfred",
     "ncaa_id": 30170
@@ -94,7 +94,7 @@
     "name": "Alverno College",
     "state": "Wisconsin",
     "association": "NCAA DIII",
-    "conference": "Northern Athletics Collegiate Conference",
+    "conference": "Coast to Coast Athletic Conference",
     "url": "https://athletics.alverno.edu/",
     "city": "Milwaukee",
     "ncaa_id": 28746
@@ -116,15 +116,6 @@
     "url": "https://athletics.anderson.edu/",
     "city": "Anderson",
     "ncaa_id": 13028
-  },
-  {
-    "name": "Anna Maria College",
-    "state": "Massachusetts",
-    "association": "NCAA DIII",
-    "conference": "Massachusetts State Collegiate Athletic Conference",
-    "url": "https://goamcats.com/",
-    "city": "Paxton",
-    "ncaa_id": 26
   },
   {
     "name": "Arcadia University",
@@ -225,16 +216,6 @@
     "url": "https://athletics.bates.edu/",
     "city": "Lewiston",
     "ncaa_id": 50
-  },
-  {
-    "name": "Bay Path University",
-    "state": "Massachusetts",
-    "association": "NCAA DIII",
-    "conference": "New England Collegiate Conference",
-    "url": "https://athletics.baypath.edu/",
-    "city": "Longmeadow",
-    "favicon_url": "https://athletics.baypath.edu/favicon.ico",
-    "ncaa_id": 506555
   },
   {
     "name": "Beloit College",
@@ -395,7 +376,7 @@
     "name": "California Institute of Technology",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://gocaltech.com/",
     "city": "Pasadena",
     "ncaa_id": 107
@@ -404,7 +385,7 @@
     "name": "California Lutheran University",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://clusports.com/",
     "city": "Thousand Oaks",
     "ncaa_id": 105
@@ -459,7 +440,7 @@
     "name": "Carthage College",
     "state": "Wisconsin",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://athletics.carthage.edu/",
     "city": "Kenosha",
     "ncaa_id": 121
@@ -474,10 +455,10 @@
     "ncaa_id": 122
   },
   {
-    "name": "Castleton University",
+    "name": "Vermont State University-Castleton",
     "state": "Vermont",
     "association": "NCAA DIII",
-    "conference": "North Atlantic Conference",
+    "conference": "Little East Conference",
     "url": "https://castletonsports.com/",
     "city": "Castleton",
     "ncaa_id": 123
@@ -495,9 +476,9 @@
     "name": "Centenary University",
     "state": "New Jersey",
     "association": "NCAA DIII",
-    "conference": "Colonial States Athletic Conference",
+    "conference": "Atlantic East Conference",
     "url": "https://centenarycyclones.com/",
-    "city": "Shreveport",
+    "city": "Hackettstown",
     "ncaa_id": 12884
   },
   {
@@ -531,7 +512,7 @@
     "name": "Chapman University",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://chapmanathletics.com/",
     "city": "Orange",
     "ncaa_id": 134
@@ -549,7 +530,7 @@
     "name": "Christopher Newport University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Coast-To-Coast Athletic Conference",
+    "conference": "Coast to Coast Athletic Conference",
     "url": "https://cnusports.com/",
     "city": "Newport News",
     "ncaa_id": 139
@@ -571,15 +552,6 @@
     "url": "https://clarkathletics.com/",
     "city": "Worcester",
     "ncaa_id": 145
-  },
-  {
-    "name": "Clarks Summit University",
-    "state": "Pennsylvania",
-    "association": "NCAA DIII",
-    "conference": "Colonial States Athletic Conference",
-    "url": "https://gocsudefenders.com/",
-    "city": "Clarks Summit",
-    "ncaa_id": 143
   },
   {
     "name": "Clarkson University",
@@ -639,7 +611,7 @@
     "name": "Saint Elizabeth University",
     "state": "New Jersey",
     "association": "NCAA DIII",
-    "conference": "United East Conference",
+    "conference": "Atlantic East Conference",
     "url": "https://seueagles.com/",
     "city": "Morristown",
     "ncaa_id": 9684
@@ -756,7 +728,7 @@
   {
     "name": "D'Youville University",
     "state": "New York",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "East Coast Conference",
     "url": "https://dyusaints.com/",
     "city": "Buffalo",
@@ -765,8 +737,8 @@
   {
     "name": "Defiance College",
     "state": "Ohio",
-    "association": "NCAA DIII",
-    "conference": "Heartland Collegiate Athletic Conference",
+    "association": "NAIA",
+    "conference": "Wolverine-Hoosier Athletic Conference",
     "url": "https://defianceathletics.com/",
     "city": "Defiance",
     "ncaa_id": 506572
@@ -865,7 +837,7 @@
     "name": "Eastern Mennonite University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://emuroyals.com/",
     "city": "Harrisonburg",
     "ncaa_id": 203
@@ -901,7 +873,7 @@
     "name": "Elmhurst University",
     "state": "Illinois",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://elmhurstbluejays.com/",
     "city": "Elmhurst",
     "ncaa_id": 212
@@ -945,7 +917,7 @@
   {
     "name": "Emory & Henry University",
     "state": "Virginia",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "South Atlantic Conference",
     "url": "https://gowasps.com/",
     "city": "Emory",
@@ -1017,16 +989,6 @@
     "ncaa_id": 227
   },
   {
-    "name": "Fontbonne University",
-    "state": "Missouri",
-    "association": "NCAA DIII",
-    "conference": "St Louis Intercollegiate Athletic Conference",
-    "url": "https://fontbonnegriffins.com/",
-    "city": "Saint Louis",
-    "favicon_url": "https://fontbonnegriffins.com/favicon.ico",
-    "ncaa_id": 395
-  },
-  {
     "name": "Framingham State University",
     "state": "Massachusetts",
     "association": "NCAA DIII",
@@ -1074,7 +1036,7 @@
   {
     "name": "Frostburg State University",
     "state": "Maryland",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "Mountain East Conference",
     "url": "https://frostburgsports.com/",
     "city": "Frostburg",
@@ -1174,7 +1136,7 @@
     "name": "Guilford College",
     "state": "North Carolina",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://guilfordquakers.com/",
     "city": "Greensboro",
     "ncaa_id": 1112
@@ -1219,7 +1181,7 @@
     "name": "Hampden-Sydney College",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://hscathletics.com/",
     "city": "Hampden Sydney",
     "ncaa_id": 269
@@ -1309,7 +1271,7 @@
     "name": "Hollins University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://hollins.edu/athletics",
     "city": "Roanoke",
     "favicon_url": "https://hollins.edu/favicon.ico",
@@ -1400,7 +1362,7 @@
     "name": "Illinois Wesleyan University",
     "state": "Illinois",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://iwusports.com/",
     "city": "Bloomington",
     "ncaa_id": 300
@@ -1454,7 +1416,7 @@
     "name": "Johnson and Wales University - Providence",
     "state": "Rhode Island",
     "association": "NCAA DIII",
-    "conference": "Great Northeast Athletic Conference",
+    "conference": "Conference of New England",
     "url": "https://providence.jwuathletics.com/",
     "city": "Providence",
     "ncaa_id": 22626
@@ -1680,7 +1642,7 @@
     "name": "Luther College",
     "state": "Iowa",
     "association": "NCAA DIII",
-    "conference": "American Rivers Conference",
+    "conference": "Midwest Conference",
     "url": "https://luthernorse.com/",
     "city": "Decorah",
     "ncaa_id": 372
@@ -1698,7 +1660,7 @@
     "name": "University of Lynchburg",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://lynchburgsports.com/",
     "city": "Lynchburg",
     "ncaa_id": 374
@@ -1806,7 +1768,7 @@
     "name": "Maryville College",
     "state": "Tennessee",
     "association": "NCAA DIII",
-    "conference": "Collegiate Conference of the South",
+    "conference": "Southern Athletic Association",
     "url": "https://mcscots.com/",
     "city": "Maryville",
     "ncaa_id": 396
@@ -1815,7 +1777,7 @@
     "name": "Marywood University",
     "state": "Pennsylvania",
     "association": "NCAA DIII",
-    "conference": "Atlantic East Conference",
+    "conference": "Middle Atlantic Conference",
     "url": "https://marywoodpacers.com/",
     "city": "Scranton",
     "ncaa_id": 397
@@ -1860,7 +1822,7 @@
     "name": "McMurry University",
     "state": "Texas",
     "association": "NCAA DIII",
-    "conference": "Southern Collegiate Athletic Conference",
+    "conference": "American Southwest Conference",
     "url": "https://mcmurrysports.com/",
     "city": "Abilene",
     "ncaa_id": 8530
@@ -1914,7 +1876,7 @@
     "name": "Millikin University",
     "state": "Illinois",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://athletics.millikin.edu/",
     "city": "Decatur",
     "ncaa_id": 424
@@ -1986,7 +1948,7 @@
     "name": "Morrisville State College",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "North Eastern Athletic Conference",
+    "conference": "State University of New York Athletic Conference",
     "url": "https://morrisvillemustangs.com/",
     "city": "Morrisville",
     "ncaa_id": 30067
@@ -2076,7 +2038,7 @@
     "name": "Neumann University",
     "state": "Pennsylvania",
     "association": "NCAA DIII",
-    "conference": "Atlantic East Conference",
+    "conference": "Middle Atlantic Conference",
     "url": "https://neumannathletics.com/",
     "city": "Philadelphia",
     "ncaa_id": 1254
@@ -2089,15 +2051,6 @@
     "url": "https://athletics.nec.edu/",
     "city": "Henniker",
     "ncaa_id": 467
-  },
-  {
-    "name": "New Jersey City University",
-    "state": "New Jersey",
-    "association": "NCAA DIII",
-    "conference": "New Jersey Athletic Conference",
-    "url": "https://njcugothicknights.com/",
-    "city": "Jersey City",
-    "ncaa_id": 319
   },
   {
     "name": "New York University",
@@ -2130,7 +2083,7 @@
     "name": "North Central College",
     "state": "Illinois",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://northcentralcardinals.com/",
     "city": "Naperville",
     "ncaa_id": 492
@@ -2148,7 +2101,7 @@
     "name": "North Park University",
     "state": "Illinois",
     "association": "NCAA DIII",
-    "conference": "College Conference of Illinois & Wisconsin",
+    "conference": "College Conference of Illinois and Wisconsin",
     "url": "https://athletics.northpark.edu/",
     "city": "Chicago",
     "ncaa_id": 496
@@ -2265,7 +2218,7 @@
     "name": "Penn State - Abington",
     "state": "Pennsylvania",
     "association": "NCAA DIII",
-    "conference": "North Eastern Athletic Conference",
+    "conference": "United East Conference",
     "url": "https://abingtonsports.com/",
     "city": "Abington",
     "ncaa_id": 30114
@@ -2274,7 +2227,7 @@
     "name": "Penn State - Berks",
     "state": "Pennsylvania",
     "association": "NCAA DIII",
-    "conference": "North Eastern Athletic Conference",
+    "conference": "United East Conference",
     "url": "https://psuberksathletics.com/",
     "city": "Reading",
     "ncaa_id": 30044
@@ -2347,7 +2300,7 @@
     "name": "Pomona-Pitzer Colleges",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://sagehens.com/",
     "city": "Claremont",
     "ncaa_id": 549
@@ -2383,7 +2336,7 @@
     "name": "Randolph College",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://randolphwildcats.com/",
     "city": "Lynchburg",
     "ncaa_id": 566
@@ -2392,7 +2345,7 @@
     "name": "Randolph-Macon College",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://rmcathletics.com/",
     "city": "Ashland",
     "ncaa_id": 565
@@ -2401,7 +2354,7 @@
     "name": "Regis College",
     "state": "Massachusetts",
     "association": "NCAA DIII",
-    "conference": "New England Collegiate Conference",
+    "conference": "Great Northeast Athletic Conference",
     "url": "https://goregispride.com/landing/index",
     "city": "Weston",
     "ncaa_id": 569
@@ -2464,7 +2417,7 @@
     "name": "Roanoke College",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://roanokemaroons.com/",
     "city": "Salem",
     "ncaa_id": 578
@@ -2504,15 +2457,6 @@
     "url": "https://athletics.rose-hulman.edu/",
     "city": "Terre Haute",
     "ncaa_id": 585
-  },
-  {
-    "name": "Rosemont College",
-    "state": "Pennsylvania",
-    "association": "NCAA DIII",
-    "conference": "Independent",
-    "url": "https://rosemont-ravens.com/",
-    "city": "Rosemont",
-    "ncaa_id": 15882
   },
   {
     "name": "Rowan University",
@@ -2608,7 +2552,7 @@
     "name": "Salisbury University",
     "state": "Maryland",
     "association": "NCAA DIII",
-    "conference": "Coast-To-Coast Athletic Conference",
+    "conference": "Coast to Coast Athletic Conference",
     "url": "https://suseagulls.com/",
     "city": "Salisbury",
     "ncaa_id": 622
@@ -2635,7 +2579,7 @@
     "name": "Schreiner University",
     "state": "Texas",
     "association": "NCAA DIII",
-    "conference": "Southern Collegiate Athletic Conference",
+    "conference": "American Southwest Conference",
     "url": "https://schreinermountaineers.com/",
     "city": "Kerrville",
     "ncaa_id": 1355
@@ -2653,7 +2597,7 @@
     "name": "Shenandoah University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://suhornets.com/",
     "city": "WInchester",
     "ncaa_id": 637
@@ -2707,7 +2651,7 @@
     "name": "Southwestern University",
     "state": "Texas",
     "association": "NCAA DIII",
-    "conference": "Southern Collegiate Athletic Conference",
+    "conference": "Southern Athletic Association",
     "url": "https://southwesternpirates.com/",
     "city": "Georgetown",
     "ncaa_id": 8746
@@ -2833,7 +2777,7 @@
   {
     "name": "Sul Ross State University",
     "state": "Texas",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "Lone Star Conference",
     "url": "https://srlobos.com/",
     "city": "Alpine",
@@ -2852,7 +2796,7 @@
     "name": "SUNY Cobleskill",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "North Eastern Athletic Conference",
+    "conference": "State University of New York Athletic Conference",
     "url": "https://fightingtigers.cobleskill.edu/",
     "city": "Cobleskill",
     "ncaa_id": 30083
@@ -2879,7 +2823,7 @@
     "name": "SUNY Geneseo",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "State University of New York Athletic Conference",
+    "conference": "Empire 8",
     "url": "https://geneseoknights.com/",
     "city": "Geneseo",
     "ncaa_id": 247
@@ -2897,7 +2841,7 @@
     "name": "SUNY New Paltz",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "State University of New York Athletic Conference",
+    "conference": "New Jersey Athletic Conference",
     "url": "https://nphawks.com/",
     "city": "New Paltz",
     "ncaa_id": 475
@@ -2924,7 +2868,7 @@
     "name": "SUNY Polytechnic Institute",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "North Eastern Athletic Conference",
+    "conference": "Empire 8",
     "url": "https://wildcats.sunypoly.edu/",
     "city": "Utica",
     "ncaa_id": 9500
@@ -2960,7 +2904,7 @@
     "name": "Sweet Briar College",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://vixenathletics.com/",
     "city": "Sweet Briar",
     "ncaa_id": 687
@@ -2978,7 +2922,7 @@
     "name": "The Catholic University of America",
     "state": "District of Columbia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conference",
+    "conference": "Landmark Conference",
     "url": "https://catholicathletics.com/",
     "city": "Washington",
     "ncaa_id": 124
@@ -2996,7 +2940,7 @@
     "name": "SUNY Brockport",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "State University of New York Athletic Conference",
+    "conference": "Empire 8",
     "url": "https://gobrockport.com/",
     "city": "Brockport",
     "ncaa_id": 78
@@ -3020,10 +2964,10 @@
     "ncaa_id": 618
   },
   {
-    "name": "The Sage Colleges",
+    "name": "Russell Sage College",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "Skyline Conference",
+    "conference": "Empire 8",
     "url": "https://sagegators.com/",
     "city": "Troy",
     "favicon_url": "https://sagegators.com/favicon.ico",
@@ -3050,7 +2994,7 @@
   {
     "name": "Thomas More University",
     "state": "Kentucky",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "Great Midwest Athletic Conference",
     "url": "https://thomasmoresaints.com/",
     "city": "Crestview Hills",
@@ -3087,19 +3031,10 @@
     "name": "Trinity University",
     "state": "Texas",
     "association": "NCAA DIII",
-    "conference": "Southern Collegiate Athletic Conference",
+    "conference": "Southern Athletic Association",
     "url": "https://trinitytigers.com/",
     "city": "San Antonio",
     "ncaa_id": 715
-  },
-  {
-    "name": "Trinity Washington University",
-    "state": "District of Columbia",
-    "association": "NCAA DIII",
-    "conference": "Independent",
-    "url": "https://discover.trinitydc.edu/athletics/",
-    "city": "Washington",
-    "ncaa_id": 23413
   },
   {
     "name": "Tufts University",
@@ -3133,7 +3068,7 @@
     "name": "United States Merchant Marine Academy",
     "state": "New York",
     "association": "NCAA DIII",
-    "conference": "Landmark Conference",
+    "conference": "Skyline Conference",
     "url": "https://usmmasports.com/",
     "city": "Kings Point",
     "ncaa_id": 724
@@ -3142,7 +3077,7 @@
     "name": "University Of California Santa Cruz",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Coast-To-Coast Athletic Conference",
+    "conference": "Coast to Coast Athletic Conference",
     "url": "https://goslugs.com/",
     "city": "Santa Cruz",
     "ncaa_id": 113
@@ -3178,7 +3113,7 @@
     "name": "University of La Verne",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://leopardathletics.com/",
     "city": "La Verne",
     "ncaa_id": 341
@@ -3214,7 +3149,7 @@
     "name": "University of Mary Washington",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Coast-To-Coast Athletic Conference",
+    "conference": "Coast to Coast Athletic Conference",
     "url": "https://umweagles.com/",
     "city": "Fredericksburg",
     "ncaa_id": 390
@@ -3305,7 +3240,7 @@
     "name": "University of Redlands",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://goredlands.com/",
     "city": "Redlands",
     "ncaa_id": 567
@@ -3349,8 +3284,8 @@
   {
     "name": "University of St. Thomas",
     "state": "Minnesota",
-    "association": "NCAA DIII",
-    "conference": "Minnesota Intercollegiate Athletic Conference",
+    "association": "NCAA DI",
+    "conference": "Summit League",
     "url": "https://tommiesports.com/",
     "city": "St. Paul",
     "ncaa_id": 620
@@ -3358,7 +3293,7 @@
   {
     "name": "University of Texas at Dallas",
     "state": "Texas",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "Lone Star Conference",
     "url": "https://cometsports.utdallas.edu/",
     "city": "Richardson",
@@ -3367,7 +3302,7 @@
   {
     "name": "University of Texas at Tyler",
     "state": "Texas",
-    "association": "NCAA DIII",
+    "association": "NCAA DII",
     "conference": "Lone Star Conference",
     "url": "https://uttylerpatriots.com/",
     "city": "Tyler",
@@ -3482,15 +3417,6 @@
     "ncaa_id": 733
   },
   {
-    "name": "University of Valley Forge",
-    "state": "Pennsylvania",
-    "association": "NCAA DIII",
-    "conference": "United East Conference",
-    "url": "https://vfccpatriots.com/",
-    "city": "Phoenixville",
-    "ncaa_id": 30166
-  },
-  {
     "name": "Vassar College",
     "state": "New York",
     "association": "NCAA DIII",
@@ -3503,7 +3429,7 @@
     "name": "Virginia Wesleyan University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://vwuathletics.com/",
     "city": "Virginia Beach",
     "ncaa_id": 745
@@ -3548,7 +3474,7 @@
     "name": "Washington and Lee University",
     "state": "Virginia",
     "association": "NCAA DIII",
-    "conference": "Old Dominion Athletic Conf.",
+    "conference": "Old Dominion Athletic Conference",
     "url": "https://generalssports.com/",
     "city": "Lexington",
     "ncaa_id": 752
@@ -3611,8 +3537,8 @@
   {
     "name": "Wesleyan College",
     "state": "Georgia",
-    "association": "NCAA DIII",
-    "conference": "Collegiate Conference of the South",
+    "association": "NAIA",
+    "conference": "Southern States Athletic Conference",
     "url": "https://wesleyanathletics.com/",
     "city": "Macon",
     "ncaa_id": 14718
@@ -3666,7 +3592,7 @@
     "name": "Westminster College",
     "state": "Missouri",
     "association": "NCAA DIII",
-    "conference": "St Louis Intercollegiate Athletic Conference",
+    "conference": "St. Louis Intercollegiate Athletic Conference",
     "url": "https://wcbluejays.wcmo.edu/",
     "city": "Fulton",
     "ncaa_id": 1451
@@ -3711,7 +3637,7 @@
     "name": "Whittier College",
     "state": "California",
     "association": "NCAA DIII",
-    "conference": "Southern California Intercollegiate Athletic Conf.",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://wcpoets.com/",
     "city": "Whittier",
     "ncaa_id": 781
@@ -3855,7 +3781,7 @@
     "name": "York College of Pennsylvania",
     "state": "Pennsylvania",
     "association": "NCAA DIII",
-    "conference": "Capital Athletic Conference",
+    "conference": "Middle Atlantic Conference",
     "url": "https://ycpspartans.com/",
     "city": "York",
     "ncaa_id": 815
@@ -3865,7 +3791,7 @@
     "city": "Abilene",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Western Athletic Conference",
+    "conference": "United Athletic Conference",
     "url": "https://acusports.com/",
     "ncaa_id": 2
   },
@@ -3892,7 +3818,7 @@
     "city": "Lorman",
     "state": "Mississippi",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://alcornsports.com/",
     "ncaa_id": 17
   },
@@ -3946,7 +3872,7 @@
     "city": "Clarksville",
     "state": "Tennessee",
     "association": "NCAA DI",
-    "conference": "Atlantic Sun Conference",
+    "conference": "United Athletic Conference",
     "url": "https://letsgopeay.com/",
     "ncaa_id": 43
   },
@@ -3982,7 +3908,7 @@
     "city": "Daytona Beach",
     "state": "Florida",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://bcuathletics.com/",
     "ncaa_id": 61
   },
@@ -4000,7 +3926,7 @@
     "city": "Boise",
     "state": "Idaho",
     "association": "NCAA DI",
-    "conference": "Mountain West Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://broncosports.com/",
     "ncaa_id": 66
   },
@@ -4054,7 +3980,7 @@
     "city": "Providence",
     "state": "Rhode Island",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://brownbears.com/",
     "ncaa_id": 80
   },
@@ -4108,7 +4034,7 @@
     "city": "Fresno",
     "state": "California",
     "association": "NCAA DI",
-    "conference": "Mountain West Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://gobulldogs.com/",
     "ncaa_id": 96
   },
@@ -4144,7 +4070,7 @@
     "city": "Sacramento",
     "state": "California",
     "association": "NCAA DI",
-    "conference": "Big Sky Conference",
+    "conference": "Big West Conference",
     "url": "https://hornetsports.com/",
     "ncaa_id": 102
   },
@@ -4270,7 +4196,7 @@
     "city": "Fort Collins",
     "state": "Colorado",
     "association": "NCAA DI",
-    "conference": "Mountain West Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://csurams.com/",
     "ncaa_id": 156
   },
@@ -4297,7 +4223,7 @@
     "city": "Ithaca",
     "state": "New York",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://cornellbigred.com/",
     "ncaa_id": 167
   },
@@ -4315,7 +4241,7 @@
     "city": "Hanover",
     "state": "New Hampshire",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://dartmouthsports.com/",
     "ncaa_id": 172
   },
@@ -4333,7 +4259,7 @@
     "city": "Dover",
     "state": "Delaware",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://dsuhornets.com/",
     "ncaa_id": 178
   },
@@ -4414,7 +4340,7 @@
     "city": "Richmond",
     "state": "Kentucky",
     "association": "NCAA DI",
-    "conference": "Atlantic Sun Conference",
+    "conference": "United Athletic Conference",
     "url": "https://ekusports.com/",
     "ncaa_id": 202
   },
@@ -4468,7 +4394,7 @@
     "city": "Tallahassee",
     "state": "Florida",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://famuathletics.com/",
     "ncaa_id": 228
   },
@@ -4594,7 +4520,7 @@
     "city": "Spokane",
     "state": "Washington",
     "association": "NCAA DI",
-    "conference": "West Coast Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://gozags.com/",
     "ncaa_id": 260
   },
@@ -4603,7 +4529,7 @@
     "city": "Grambling",
     "state": "Louisiana",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://gsutigers.com/",
     "ncaa_id": 261
   },
@@ -4630,7 +4556,7 @@
     "city": "Cambridge",
     "state": "Massachusetts",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://gocrimson.com/",
     "ncaa_id": 275
   },
@@ -4666,7 +4592,7 @@
     "city": "Washington",
     "state": "District of Columbia",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://hubison.com/",
     "ncaa_id": 290
   },
@@ -4707,11 +4633,11 @@
     "ncaa_id": 306
   },
   {
-    "name": "Indiana University-Purdue University Fort Wayne",
+    "name": "Purdue University Fort Wayne",
     "city": "Fort Wayne",
     "state": "Indiana",
     "association": "NCAA DI",
-    "conference": "Summit League",
+    "conference": "Horizon League",
     "url": "https://gomastodons.com/",
     "ncaa_id": 308
   },
@@ -4747,7 +4673,7 @@
     "city": "Jackson",
     "state": "Mississippi",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://gojsutigers.com/",
     "ncaa_id": 314
   },
@@ -4891,7 +4817,7 @@
     "city": "Ruston",
     "state": "Louisiana",
     "association": "NCAA DI",
-    "conference": "Conference USA",
+    "conference": "Sun Belt Conference",
     "url": "https://latechsports.com/",
     "ncaa_id": 366
   },
@@ -5017,7 +4943,7 @@
     "city": "Itta Bena",
     "state": "Mississippi",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://mvsusports.com/",
     "ncaa_id": 432
   },
@@ -5062,7 +4988,7 @@
     "city": "Baltimore",
     "state": "Maryland",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://morganstatebears.com/",
     "ncaa_id": 446
   },
@@ -5125,7 +5051,7 @@
     "city": "Norfolk",
     "state": "Virginia",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://nsuspartans.com/",
     "ncaa_id": 485
   },
@@ -5134,7 +5060,7 @@
     "city": "Greensboro",
     "state": "North Carolina",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conference",
+    "conference": "Coastal Athletic Association",
     "url": "https://ncataggies.com/",
     "ncaa_id": 488
   },
@@ -5143,7 +5069,7 @@
     "city": "Durham",
     "state": "North Carolina",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://nccueaglepride.com/",
     "ncaa_id": 489
   },
@@ -5161,7 +5087,7 @@
     "city": "Fargo",
     "state": "North Dakota",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://gobison.com/",
     "ncaa_id": 493
   },
@@ -5188,7 +5114,7 @@
     "city": "DeKalb",
     "state": "Illinois",
     "association": "NCAA DI",
-    "conference": "Mid-American Conference",
+    "conference": "Horizon League",
     "url": "https://niuhuskies.com/",
     "ncaa_id": 503
   },
@@ -5269,7 +5195,7 @@
     "city": "Tulsa",
     "state": "Oklahoma",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://oruathletics.com/",
     "ncaa_id": 527
   },
@@ -5278,7 +5204,7 @@
     "city": "Corvallis",
     "state": "Oregon",
     "association": "NCAA DI",
-    "conference": "PAC-12 Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://osubeavers.com/",
     "ncaa_id": 528
   },
@@ -5314,7 +5240,7 @@
     "city": "Prairie View",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://pvpanthers.com/",
     "ncaa_id": 553
   },
@@ -5332,7 +5258,7 @@
     "city": "Princeton",
     "state": "New Jersey",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://goprincetontigers.com/",
     "ncaa_id": 554
   },
@@ -5421,8 +5347,8 @@
     "name": "Saint Francis University",
     "city": "Loretto",
     "state": "Pennsylvania",
-    "association": "NCAA DI",
-    "conference": "Northeast Conference",
+    "association": "NCAA DIII",
+    "conference": "Presidents' Athletic Conference",
     "url": "https://sfuathletics.com/",
     "ncaa_id": 600
   },
@@ -5485,7 +5411,7 @@
     "city": "San Diego",
     "state": "California",
     "association": "NCAA DI",
-    "conference": "Mountain West Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://goaztecs.com/",
     "ncaa_id": 626
   },
@@ -5511,8 +5437,8 @@
     "name": "Savannah State University",
     "city": "Savannah",
     "state": "Georgia",
-    "association": "NCAA DI",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "association": "NCAA DII",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://ssuathletics.com/",
     "ncaa_id": 632
   },
@@ -5548,7 +5474,7 @@
     "city": "Orangeburg",
     "state": "South Carolina",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://scsuathletics.com/",
     "ncaa_id": 647
   },
@@ -5557,7 +5483,7 @@
     "city": "Brookings",
     "state": "South Dakota",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://gojacks.com/",
     "ncaa_id": 649
   },
@@ -5620,7 +5546,7 @@
     "city": "Cedar City",
     "state": "Utah",
     "association": "NCAA DI",
-    "conference": "Western Athletic Conference",
+    "conference": "Big Sky Conference",
     "url": "https://suutbirds.com/",
     "ncaa_id": 667
   },
@@ -5719,7 +5645,7 @@
     "city": "Cookeville",
     "state": "Tennessee",
     "association": "NCAA DI",
-    "conference": "Ohio Valley Conference",
+    "conference": "Southern Conference",
     "url": "https://ttusports.com/",
     "ncaa_id": 692
   },
@@ -5755,7 +5681,7 @@
     "city": "Houston",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Southwestern Athletic Conf.",
+    "conference": "Southwestern Athletic Conference",
     "url": "https://tsusports.com/",
     "ncaa_id": 699
   },
@@ -5764,7 +5690,7 @@
     "city": "San Marcos",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Sun Belt Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://txstatebobcats.com/",
     "ncaa_id": 670
   },
@@ -5908,7 +5834,7 @@
     "city": "Little Rock",
     "state": "Arkansas",
     "association": "NCAA DI",
-    "conference": "Ohio Valley Conference",
+    "conference": "United Athletic Conference",
     "url": "https://lrtrojans.com/",
     "ncaa_id": 32
   },
@@ -5935,7 +5861,7 @@
     "city": "Davis",
     "state": "California",
     "association": "NCAA DI",
-    "conference": "Big West Conference",
+    "conference": "Mountain West Conference",
     "url": "https://ucdavisaggies.com/",
     "ncaa_id": 108
   },
@@ -5980,7 +5906,7 @@
     "city": "Conway",
     "state": "Arkansas",
     "association": "NCAA DI",
-    "conference": "Atlantic Sun Conference",
+    "conference": "United Athletic Conference",
     "url": "https://ucasports.com/",
     "ncaa_id": 1004
   },
@@ -6043,7 +5969,7 @@
     "city": "Denver",
     "state": "Colorado",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "West Coast Conference",
     "url": "https://denverpioneers.com/",
     "ncaa_id": 183
   },
@@ -6087,7 +6013,7 @@
     "name": "University of Hartford",
     "city": "West Hartford",
     "state": "Connecticut",
-    "association": "NCAA DI",
+    "association": "NCAA DIII",
     "conference": "Conference of New England",
     "url": "https://hartfordhawks.com/",
     "ncaa_id": 272
@@ -6097,7 +6023,7 @@
     "city": "Honolulu",
     "state": "Hawaii",
     "association": "NCAA DI",
-    "conference": "Big West Conference",
+    "conference": "Mountain West Conference",
     "url": "https://hawaiiathletics.com/",
     "ncaa_id": 277
   },
@@ -6133,7 +6059,7 @@
     "city": "Chicago",
     "state": "Illinois",
     "association": "NCAA DI",
-    "conference": "Horizon League",
+    "conference": "Missouri Valley Conference",
     "url": "https://uicflames.com/",
     "ncaa_id": 302
   },
@@ -6214,7 +6140,7 @@
     "city": "Princess Anne",
     "state": "Maryland",
     "association": "NCAA DI",
-    "conference": "Mid-Eastern Athletic Conf.",
+    "conference": "Mid-Eastern Athletic Conference",
     "url": "https://easternshorehawks.com/",
     "ncaa_id": 393
   },
@@ -6304,7 +6230,7 @@
     "city": "Kansas City",
     "state": "Missouri",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://kcroos.com",
     "ncaa_id": 2707
   },
@@ -6421,7 +6347,7 @@
     "city": "Grand Forks",
     "state": "North Dakota",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://fightinghawks.com",
     "ncaa_id": 494
   },
@@ -6494,7 +6420,7 @@
     "city": "Philadelphia",
     "state": "Pennsylvania",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://pennathletics.com/",
     "ncaa_id": 540
   },
@@ -6585,7 +6511,7 @@
     "city": "Vermillion",
     "state": "South Dakota",
     "association": "NCAA DI",
-    "conference": "The Summit League",
+    "conference": "Summit League",
     "url": "https://goyotes.com/",
     "ncaa_id": 650
   },
@@ -6648,7 +6574,7 @@
     "city": "Arlington",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Western Athletic Conference",
+    "conference": "United Athletic Conference",
     "url": "https://utamavs.com/",
     "ncaa_id": 702
   },
@@ -6666,7 +6592,7 @@
     "city": "El Paso",
     "state": "Texas",
     "association": "NCAA DI",
-    "conference": "Conference USA",
+    "conference": "Mountain West Conference",
     "url": "https://utepathletics.com/",
     "ncaa_id": 704
   },
@@ -6801,7 +6727,7 @@
     "city": "Logan",
     "state": "Utah",
     "association": "NCAA DI",
-    "conference": "Mountain West Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://utahstateaggies.com/",
     "ncaa_id": 731
   },
@@ -6810,7 +6736,7 @@
     "city": "Orem",
     "state": "Utah",
     "association": "NCAA DI",
-    "conference": "Western Athletic Conference",
+    "conference": "Big West Conference",
     "url": "https://gouvu.com/",
     "ncaa_id": 30024
   },
@@ -6891,7 +6817,7 @@
     "city": "Pullman",
     "state": "Washington",
     "association": "NCAA DI",
-    "conference": "PAC-12 Conference",
+    "conference": "Pac-12 Conference",
     "url": "https://wsucougars.com/",
     "ncaa_id": 754
   },
@@ -6999,7 +6925,7 @@
     "city": "New Haven",
     "state": "Connecticut",
     "association": "NCAA DI",
-    "conference": "The Ivy League",
+    "conference": "Ivy League",
     "url": "https://yalebulldogs.com/",
     "ncaa_id": 813
   },
@@ -7035,7 +6961,7 @@
     "city": "Albany",
     "state": "Georgia",
     "association": "NCAA DII",
-    "conference": "Southern Intercollegiate Athletics Conference",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://asugoldenrams.com/",
     "ncaa_id": 13
   },
@@ -7124,8 +7050,8 @@
     "name": "Azusa Pacific University",
     "city": "Azusa",
     "state": "California",
-    "association": "NCAA DII",
-    "conference": "Pacific West Conference",
+    "association": "NCAA DIII",
+    "conference": "Southern California Intercollegiate Athletic Conference",
     "url": "https://apu.edu/athletics/",
     "ncaa_id": 30146
   },
@@ -7151,7 +7077,7 @@
     "name": "Bellarmine University",
     "city": "Louisville",
     "state": "Kentucky",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Atlantic Sun Conference",
     "url": "https://athletics.bellarmine.edu/",
     "ncaa_id": 52
@@ -7179,7 +7105,7 @@
     "city": "Columbia",
     "state": "South Carolina",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://benedicttigers.com/",
     "ncaa_id": 55
   },
@@ -7211,11 +7137,11 @@
     "ncaa_id": 65
   },
   {
-    "name": "Bluefield State College",
+    "name": "Bluefield State University",
     "city": "Bluefield",
     "state": "West Virginia",
     "association": "NCAA DII",
-    "conference": "Independent",
+    "conference": "Central Intercollegiate Athletic Association",
     "url": "https://athletics.bluefieldstate.edu/",
     "ncaa_id": 985
   },
@@ -7232,7 +7158,7 @@
     "name": "Brevard College",
     "city": "Brevard",
     "state": "North Carolina",
-    "association": "NCAA DII",
+    "association": "NCAA DIII",
     "conference": "USA South Athletic Conference",
     "url": "https://bctornados.com/",
     "ncaa_id": 30094
@@ -7250,8 +7176,8 @@
     "name": "California Baptist University",
     "city": "Riverside",
     "state": "California",
-    "association": "NCAA DII",
-    "conference": "Western Athletic Conference",
+    "association": "NCAA DI",
+    "conference": "Big West Conference",
     "url": "https://cbulancers.com/",
     "ncaa_id": 30135
   },
@@ -7377,7 +7303,7 @@
     "city": "Wilberforce",
     "state": "Ohio",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://wilberforcebulldogs.com/",
     "ncaa_id": 30049
   },
@@ -7416,15 +7342,6 @@
     "conference": "Central Atlantic Collegiate Conference",
     "url": "https://griffinathletics.com/",
     "ncaa_id": 21323
-  },
-  {
-    "name": "Cheyney University of Pennsylvania",
-    "city": "Cheyney",
-    "state": "Pennsylvania",
-    "association": "NCAA DII",
-    "conference": "Pennsylvania State Athletic Conference",
-    "url": "https://cheyneyathletics.com/",
-    "ncaa_id": 506537
   },
   {
     "name": "Chowan University",
@@ -7467,7 +7384,7 @@
     "city": "Atlanta",
     "state": "Georgia",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://clarkatlantasports.com/",
     "ncaa_id": 144
   },
@@ -7545,15 +7462,6 @@
     "ncaa_id": 1028
   },
   {
-    "name": "Concordia College",
-    "city": "Bronxville",
-    "state": "New York",
-    "association": "NCAA DII",
-    "conference": "Central Atlantic Collegiate Conference",
-    "url": "https://concordiaclippers.com/",
-    "ncaa_id": 161
-  },
-  {
     "name": "Concordia University - Irvine",
     "city": "Irvine",
     "state": "California",
@@ -7603,7 +7511,7 @@
     "city": "Elkins",
     "state": "West Virginia",
     "association": "NCAA DII",
-    "conference": "Great Midwest Athletic Conference",
+    "conference": "Mountain East Conference",
     "url": "https://senatornation.com/",
     "ncaa_id": 174
   },
@@ -7620,8 +7528,8 @@
     "name": "Utah Tech University",
     "city": "St. George",
     "state": "Utah",
-    "association": "NCAA DII",
-    "conference": "Western Athletic Conference",
+    "association": "NCAA DI",
+    "conference": "Big Sky Conference",
     "url": "https://utahtechtrailblazers.com/",
     "ncaa_id": 30095
   },
@@ -7828,7 +7736,7 @@
     "city": "Fort Valley",
     "state": "Georgia",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://fvsusports.com/",
     "ncaa_id": 237
   },
@@ -7855,7 +7763,7 @@
     "city": "Fresno",
     "state": "California",
     "association": "NCAA DII",
-    "conference": "Pacific West Conference",
+    "conference": "California Collegiate Athletic Association",
     "url": "https://www.fpuathletics.com/",
     "ncaa_id": 30147
   },
@@ -7999,7 +7907,7 @@
     "city": "Frankfort",
     "state": "Kentucky",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://ksuthorobreds.com/",
     "ncaa_id": 332
   },
@@ -8062,7 +7970,7 @@
     "city": "Jackson",
     "state": "Tennessee",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://golcdragons.com/",
     "ncaa_id": 347
   },
@@ -8070,7 +7978,7 @@
     "name": "Le Moyne College",
     "city": "Syracuse",
     "state": "New York",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Northeast Conference",
     "url": "https://lemoynedolphins.com/",
     "ncaa_id": 349
@@ -8098,7 +8006,7 @@
     "city": "Memphis",
     "state": "Tennessee",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://athletics.loc.edu/",
     "ncaa_id": 350
   },
@@ -8134,7 +8042,7 @@
     "city": "Jefferson City",
     "state": "Missouri",
     "association": "NCAA DII",
-    "conference": "Mid-America Intercollegiate Athletics Association",
+    "conference": "Great Lakes Valley Conference",
     "url": "https://lubluetigers.com/",
     "ncaa_id": 356
   },
@@ -8151,7 +8059,7 @@
     "name": "Lindenwood University",
     "city": "Saint Charles",
     "state": "Missouri",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Ohio Valley Conference",
     "url": "https://www.lindenwoodlions.com/",
     "ncaa_id": 30136
@@ -8173,16 +8081,6 @@
     "conference": "Pennsylvania State Athletic Conference",
     "url": "https://golhu.com/",
     "ncaa_id": 360
-  },
-  {
-    "name": "Long Island University Post",
-    "city": "Brookville",
-    "state": "New York",
-    "association": "NCAA DII",
-    "conference": "East Coast Conference",
-    "url": "https://liupostpioneers.com/",
-    "favicon_url": "https://liupostpioneers.com/favicon.ico",
-    "ncaa_id": 361
   },
   {
     "name": "Lubbock Christian University",
@@ -8261,7 +8159,7 @@
     "name": "Mercyhurst University",
     "city": "Erie",
     "state": "Pennsylvania",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Northeast Conference",
     "url": "https://www.hurstathletics.com/",
     "ncaa_id": 408
@@ -8270,7 +8168,7 @@
     "name": "Merrimack College",
     "city": "North Andover",
     "state": "Massachusetts",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Metro Conference",
     "url": "https://www.merrimackathletics.com/",
     "ncaa_id": 410
@@ -8307,7 +8205,7 @@
     "city": "Fairfield",
     "state": "Alabama",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://milesgoldenbears.com/",
     "ncaa_id": 422
   },
@@ -8406,7 +8304,7 @@
     "city": "Atlanta",
     "state": "Georgia",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://athletics.morehouse.edu/",
     "ncaa_id": 445
   },
@@ -8519,15 +8417,6 @@
     "ncaa_id": 24639
   },
   {
-    "name": "Oakland City University",
-    "city": "Oakland City",
-    "state": "Indiana",
-    "association": "NCAA DII",
-    "conference": "Independent",
-    "url": "https://gomightyoaks.com/",
-    "ncaa_id": 506545
-  },
-  {
     "name": "Ohio Dominican University",
     "city": "Columbus",
     "state": "Ohio",
@@ -8555,15 +8444,6 @@
     "ncaa_id": 30179
   },
   {
-    "name": "Oklahoma Panhandle State University",
-    "city": "Goodwell",
-    "state": "Oklahoma",
-    "association": "NCAA DII",
-    "conference": "Heartland Conference",
-    "url": "https://opsuaggies.com/",
-    "ncaa_id": 506515
-  },
-  {
     "name": "Ouachita Baptist University",
     "city": "Arkadelphia",
     "state": "Arkansas",
@@ -8580,15 +8460,6 @@
     "conference": "Northeast-10 Conference",
     "url": "https://paceuathletics.com/",
     "ncaa_id": 533
-  },
-  {
-    "name": "Paine College",
-    "city": "Augusta",
-    "state": "Georgia",
-    "association": "NCAA DII",
-    "conference": "Southern Intercollegiate Athletics Conference",
-    "url": "https://paineathletics.com/",
-    "ncaa_id": 506552
   },
   {
     "name": "Palm Beach Atlantic University",
@@ -8639,7 +8510,7 @@
     "name": "Queens University Of Charlotte",
     "city": "Charlotte",
     "state": "North Carolina",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Atlantic Sun Conference",
     "url": "https://www.queensathletics.com/",
     "ncaa_id": 11504
@@ -8717,15 +8588,6 @@
     "ncaa_id": 593
   },
   {
-    "name": "Saint Josephs College",
-    "city": "Rensselaer",
-    "state": "Indiana",
-    "association": "NCAA DII",
-    "conference": "",
-    "url": "https://gomonks.com/",
-    "ncaa_id": 8687
-  },
-  {
     "name": "Saint Leo University",
     "city": "Saint Leo",
     "state": "Florida",
@@ -8766,7 +8628,7 @@
     "city": "Salem",
     "state": "West Virginia",
     "association": "NCAA DII",
-    "conference": "Great Midwest Athletic Conference",
+    "conference": "Independent",
     "url": "https://siutigerpride.com/",
     "ncaa_id": 19117
   },
@@ -8955,7 +8817,7 @@
     "city": "Mobile",
     "state": "Alabama",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://shcbadgers.com/",
     "ncaa_id": 30191
   },
@@ -8973,7 +8835,7 @@
     "city": "Austin",
     "state": "Texas",
     "association": "NCAA DII",
-    "conference": "Heartland Conference",
+    "conference": "Lone Star Conference",
     "url": "https://gohilltoppers.com/",
     "ncaa_id": 1334
   },
@@ -8982,7 +8844,7 @@
     "city": "San Antonio",
     "state": "Texas",
     "association": "NCAA DII",
-    "conference": "Heartland Conference",
+    "conference": "Lone Star Conference",
     "url": "https://rattlerathletics.com/",
     "ncaa_id": 1346
   },
@@ -8999,7 +8861,7 @@
     "name": "Stonehill College",
     "city": "Easton",
     "state": "Massachusetts",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Northeast Conference",
     "url": "https://www.stonehillskyhawks.com/",
     "ncaa_id": 682
@@ -9008,17 +8870,17 @@
     "name": "Tarleton State University",
     "city": "Stephenville",
     "state": "Texas",
-    "association": "NCAA DII",
-    "conference": "Western Athletic Conference",
+    "association": "NCAA DI",
+    "conference": "United Athletic Conference",
     "url": "https://tarletonsports.com/",
     "ncaa_id": 1395
   },
   {
-    "name": "Texas A&M Commerce",
+    "name": "East Texas A&M University",
     "city": "Commerce",
     "state": "Texas",
-    "association": "NCAA DII",
-    "conference": "Lone Star Conference",
+    "association": "NCAA DI",
+    "conference": "Southland Conference",
     "url": "https://lionathletics.com/",
     "ncaa_id": 199
   },
@@ -9109,7 +8971,7 @@
     "city": "Tuskegee",
     "state": "Alabama",
     "association": "NCAA DII",
-    "conference": "Southern Intercol. Ath. Conf.",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://goldentigersports.com/",
     "ncaa_id": 720
   },
@@ -9324,7 +9186,7 @@
     "name": "University Of New Haven",
     "city": "West Haven",
     "state": "Connecticut",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Northeast Conference",
     "url": "https://www.newhavenchargers.com/",
     "ncaa_id": 470
@@ -9333,8 +9195,8 @@
     "name": "University Of North Alabama",
     "city": "Florence",
     "state": "Alabama",
-    "association": "NCAA DII",
-    "conference": "Atlantic Sun Conference",
+    "association": "NCAA DI",
+    "conference": "United Athletic Conference",
     "url": "https://roarlions.com/",
     "ncaa_id": 487
   },
@@ -9387,7 +9249,7 @@
     "name": "University Of Southern Indiana",
     "city": "Evansville",
     "state": "Indiana",
-    "association": "NCAA DII",
+    "association": "NCAA DI",
     "conference": "Ohio Valley Conference",
     "url": "https://www.gousieagles.com/",
     "ncaa_id": 661
@@ -9407,7 +9269,7 @@
     "city": "Odessa",
     "state": "Texas",
     "association": "NCAA DII",
-    "conference": "Heartland Conference",
+    "conference": "Lone Star Conference",
     "url": "https://utpbfalcons.com/",
     "ncaa_id": 30088
   },
@@ -9434,8 +9296,8 @@
     "name": "University Of West Florida",
     "city": "Pensacola",
     "state": "Florida",
-    "association": "NCAA DII",
-    "conference": "Gulf South Conference",
+    "association": "NCAA DI",
+    "conference": "Atlantic Sun Conference",
     "url": "https://goargos.com/",
     "ncaa_id": 11740
   },
@@ -9443,8 +9305,8 @@
     "name": "University Of West Georgia",
     "city": "Carrollton",
     "state": "Georgia",
-    "association": "NCAA DII",
-    "conference": "Atlantic Sun Conference",
+    "association": "NCAA DI",
+    "conference": "United Athletic Conference",
     "url": "https://uwgathletics.com/",
     "ncaa_id": 766
   },
@@ -9683,20 +9545,10 @@
     "ncaa_id": 30154
   },
   {
-    "name": "Alice Lloyd College",
-    "city": "Pippa Passes",
-    "state": "Kentucky",
-    "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
-    "url": "https://alicelloydeagles.com/",
-    "favicon_url": "https://alicelloydeagles.com/assets/favicons/favicon-32x32.png",
-    "ncaa_id": 500112
-  },
-  {
     "name": "Allen University",
     "city": "Columbia",
     "state": "South Carolina",
-    "association": "NAIA",
+    "association": "NCAA DII",
     "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://auyellowjackets.com/",
     "ncaa_id": 30240
@@ -9715,7 +9567,7 @@
     "city": "Phoenix",
     "state": "Arizona",
     "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://acufirestorm.com/",
     "ncaa_id": 504994
   },
@@ -9723,7 +9575,7 @@
     "name": "Asbury University",
     "city": "Wilmore",
     "state": "Kentucky",
-    "association": "NAIA",
+    "association": "NCAA DIII",
     "conference": "Collegiate Conference of the South",
     "url": "https://asburyeagles.com/",
     "ncaa_id": 30243
@@ -9742,7 +9594,7 @@
     "city": "Kansas City",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "Heart of America Athletic Conference",
+    "conference": "Kansas Collegiate Athletic Conference",
     "url": "https://avilaathletics.com/",
     "favicon_url": "https://avilaathletics.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 500322
@@ -9761,7 +9613,7 @@
     "city": "Bellevue",
     "state": "Nebraska",
     "association": "NAIA",
-    "conference": "North Star Athletic Association",
+    "conference": "Frontier Conference",
     "url": "https://bubruins.com/",
     "ncaa_id": 500415
   },
@@ -9779,7 +9631,7 @@
     "city": "Mesa",
     "state": "Arizona",
     "association": "NAIA",
-    "conference": "California Pacific Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://benuredhawks.com/",
     "ncaa_id": 296
   },
@@ -9816,7 +9668,7 @@
     "city": "McKenzie",
     "state": "Tennessee",
     "association": "NAIA",
-    "conference": "Southern States Athletic Conference",
+    "conference": "Mid-South Conference",
     "url": "https://bethelathletics.com/",
     "ncaa_id": 500500
   },
@@ -9852,7 +9704,7 @@
     "city": "Owensboro",
     "state": "Kentucky",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://bresciabearcats.com/",
     "favicon_url": "https://bresciabearcats.com/assets/favicons/favicon-48x48.png",
     "ncaa_id": 500610
@@ -9885,15 +9737,6 @@
     "ncaa_id": 500660
   },
   {
-    "name": "California State University Maritime Academy",
-    "city": "Vallejo",
-    "state": "California",
-    "association": "NAIA",
-    "conference": "California Pacific Conference",
-    "url": "https://gokeelhaulers.com/",
-    "ncaa_id": 500745
-  },
-  {
     "name": "Calumet College of St. Joseph",
     "city": "Whiting",
     "state": "Indiana",
@@ -9915,7 +9758,7 @@
     "name": "Carlow University",
     "city": "Pittsburgh",
     "state": "Pennsylvania",
-    "association": "NAIA",
+    "association": "NCAA DIII",
     "conference": "Allegheny Mountain Collegiate Conference",
     "url": "https://athletics.carlow.edu/",
     "ncaa_id": 30253
@@ -9944,7 +9787,7 @@
     "city": "McPherson",
     "state": "Kansas",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Sooner Athletic Conference",
     "url": "https://ccctigers.com/",
     "ncaa_id": 506327
   },
@@ -9971,7 +9814,7 @@
     "city": "Howell",
     "state": "Michigan",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Wolverine-Hoosier Athletic Conference",
     "url": "https://www.clearycougars.com/",
     "ncaa_id": 506322
   },
@@ -10007,7 +9850,7 @@
     "city": "Point Lookout",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Sooner Athletic Conference",
     "url": "https://bobcats.cofo.edu/",
     "ncaa_id": 504000
   },
@@ -10061,7 +9904,7 @@
     "city": "Paragould",
     "state": "Arkansas",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "American Midwest Conference",
     "url": "https://www.crcpioneers.com/",
     "ncaa_id": 506350
   },
@@ -10088,7 +9931,7 @@
     "city": "Madison",
     "state": "South Dakota",
     "association": "NAIA",
-    "conference": "North Star Athletic Association",
+    "conference": "Frontier Conference",
     "url": "https://dsuathletics.com/",
     "ncaa_id": 506066
   },
@@ -10116,7 +9959,7 @@
     "city": "Dickinson",
     "state": "North Dakota",
     "association": "NAIA",
-    "conference": "North Star Athletic Association",
+    "conference": "Frontier Conference",
     "url": "https://dsubluehawks.com/",
     "ncaa_id": 506123
   },
@@ -10157,11 +10000,11 @@
     "ncaa_id": 506406
   },
   {
-    "name": "Edward Waters College",
+    "name": "Edward Waters University",
     "city": "Jacksonville",
     "state": "Florida",
-    "association": "NAIA",
-    "conference": "Gulf Coast Athletic Conference",
+    "association": "NCAA DII",
+    "conference": "Southern Intercollegiate Athletic Conference",
     "url": "https://ewutigerpride.com/",
     "ncaa_id": 30244
   },
@@ -10170,7 +10013,7 @@
     "city": "Prescott",
     "state": "Arizona",
     "association": "NAIA",
-    "conference": "California Pacific Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://eraueagles.com/",
     "ncaa_id": 506341
   },
@@ -10179,7 +10022,7 @@
     "city": "Springfield",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "Heart of America Athletic Conference",
+    "conference": "Kansas Collegiate Athletic Conference",
     "url": "https://evangelathletics.com/",
     "ncaa_id": 506080
   },
@@ -10207,7 +10050,7 @@
     "city": "Nashville",
     "state": "Tennessee",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "HBCU Athletic Conference",
     "url": "https://www.fiskathletics.com/",
     "favicon_url": "https://www.fiskathletics.com/favicon.ico",
     "ncaa_id": 506381
@@ -10235,7 +10078,7 @@
     "city": "Henderson",
     "state": "Tennessee",
     "association": "NAIA",
-    "conference": "American Midwest Conference",
+    "conference": "Mid-South Conference",
     "url": "https://gofhulions.com/",
     "ncaa_id": 501810
   },
@@ -10262,7 +10105,7 @@
     "city": "Lawrenceville",
     "state": "Georgia",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Continental Athletic Conference",
     "url": "https://grizzlyathletics.com/",
     "ncaa_id": 506449
   },
@@ -10362,7 +10205,7 @@
     "city": "Fullerton",
     "state": "California",
     "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://hiuroyals.com/",
     "ncaa_id": 504017
   },
@@ -10380,7 +10223,7 @@
     "city": "Austin",
     "state": "Texas",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://htramsathletics.com/",
     "ncaa_id": 502215
   },
@@ -10398,7 +10241,7 @@
     "city": "Richmond",
     "state": "Indiana",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://iueredwolves.com/",
     "favicon_url": "https://iueredwolves.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 502288
@@ -10408,7 +10251,7 @@
     "city": "Kokomo",
     "state": "Indiana",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://iukcougars.com/",
     "ncaa_id": 502278
   },
@@ -10417,7 +10260,7 @@
     "city": "Gary",
     "state": "Indiana",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Chicagoland Collegiate Athletic Conference",
     "url": "https://iunredhawks.com/",
     "ncaa_id": 502290
   },
@@ -10435,7 +10278,7 @@
     "city": "New Albany",
     "state": "Indiana",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://iusathletics.com/",
     "ncaa_id": 502300
   },
@@ -10449,11 +10292,11 @@
     "ncaa_id": 502332
   },
   {
-    "name": "Jarvis Christian College",
+    "name": "Jarvis Christian University",
     "city": "Hawkins",
     "state": "Texas",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://jcubulldogs.com/",
     "ncaa_id": 506004
   },
@@ -10499,7 +10342,7 @@
     "city": "Grayson",
     "state": "Kentucky",
     "association": "NAIA",
-    "conference": "Mid-South Conference",
+    "conference": "River States Conference",
     "url": "https://kcuknights.com/",
     "favicon_url": "https://kcuknights.com/assets/favicons/favicon-48x48.png",
     "ncaa_id": 502500
@@ -10509,7 +10352,7 @@
     "city": "Riverside",
     "state": "California",
     "association": "NAIA",
-    "conference": "California Pacific Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://lsugoldeneagles.com/",
     "ncaa_id": 502567
   },
@@ -10518,7 +10361,7 @@
     "city": "Langston",
     "state": "Oklahoma",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "Sooner Athletic Conference",
     "url": "https://langstonsports.com/",
     "ncaa_id": 506054
   },
@@ -10536,7 +10379,7 @@
     "city": "Lewiston",
     "state": "Idaho",
     "association": "NAIA",
-    "conference": "Frontier Conference",
+    "conference": "Cascade Collegiate Conference",
     "url": "https://lcwarriors.com/",
     "ncaa_id": 506318
   },
@@ -10545,7 +10388,7 @@
     "city": "San Dimas",
     "state": "California",
     "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://www.lpuwarriors.com/",
     "ncaa_id": 502695
   },
@@ -10554,7 +10397,7 @@
     "city": "Marietta",
     "state": "Georgia",
     "association": "NAIA",
-    "conference": "Mid-South Conference",
+    "conference": "Southern States Athletic Conference",
     "url": "https://liferunningeagles.com/",
     "ncaa_id": 502694
   },
@@ -10586,15 +10429,6 @@
     "ncaa_id": 502787
   },
   {
-    "name": "Lourdes University",
-    "city": "Sylvania",
-    "state": "Ohio",
-    "association": "NAIA",
-    "conference": "Wolverine-Hoosier Athletic Conference",
-    "url": "https://lourdesathletics.com/",
-    "ncaa_id": 506385
-  },
-  {
     "name": "Loyola University New Orleans",
     "city": "New Orleans",
     "state": "Louisiana",
@@ -10607,7 +10441,7 @@
     "name": "Lyon College",
     "city": "Batesville",
     "state": "Arkansas",
-    "association": "NAIA",
+    "association": "NCAA DIII",
     "conference": "St. Louis Intercollegiate Athletic Conference",
     "url": "https://lyonscots.com/",
     "ncaa_id": 22989
@@ -10640,20 +10474,11 @@
     "ncaa_id": 502981
   },
   {
-    "name": "Marymount California University",
-    "city": "Rancho Palos Verdes",
-    "state": "California",
-    "association": "NAIA",
-    "conference": "California Pacific Conference",
-    "url": "https://marinerathletics.com/",
-    "ncaa_id": 506383
-  },
-  {
     "name": "Mayville State University",
     "city": "Mayville",
     "state": "North Dakota",
     "association": "NAIA",
-    "conference": "North Star Athletic Association",
+    "conference": "Frontier Conference",
     "url": "https://msucomets.com/",
     "ncaa_id": 502225
   },
@@ -10670,8 +10495,8 @@
     "name": "Menlo College",
     "city": "Atherton",
     "state": "California",
-    "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "association": "NCAA DII",
+    "conference": "California Collegiate Athletic Association",
     "url": "https://menloathletics.com/",
     "ncaa_id": 405
   },
@@ -10716,7 +10541,7 @@
     "city": "Midway",
     "state": "Kentucky",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://gomidwayeagles.com/",
     "ncaa_id": 503175
   },
@@ -10734,7 +10559,7 @@
     "city": "St. Louis",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "American Midwest Conference",
+    "conference": "Heart of America Athletic Conference",
     "url": "https://mbuspartans.com/",
     "ncaa_id": 503262
   },
@@ -10822,20 +10647,11 @@
     "ncaa_id": 503405
   },
   {
-    "name": "Multnomah University",
-    "city": "Portland",
-    "state": "Oregon",
-    "association": "NAIA",
-    "conference": "Cascade Collegiate Conference",
-    "url": "https://gomulions.com/",
-    "ncaa_id": 503415
-  },
-  {
     "name": "Northern New Mexico College",
     "city": "Espanola",
     "state": "New Mexico",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "California Pacific Conference",
     "url": "https://nnmceagles.com/",
     "ncaa_id": 506343
   },
@@ -10865,15 +10681,6 @@
     "conference": "Great Plains Athletic Conference",
     "url": "https://nwcraiders.com/",
     "ncaa_id": 509
-  },
-  {
-    "name": "Ohio Christian University",
-    "city": "Circleville",
-    "state": "Ohio",
-    "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
-    "url": "https://ocutrailblazers.com/",
-    "ncaa_id": 506333
   },
   {
     "name": "Oklahoma City University",
@@ -10953,7 +10760,7 @@
     "city": "Parkville",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "American Midwest Conference",
+    "conference": "Heart of America Athletic Conference",
     "url": "https://parkathletics.com/",
     "ncaa_id": 504050
   },
@@ -10962,7 +10769,7 @@
     "city": "Dallas",
     "state": "Texas",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://pqc.edu/athletics/",
     "ncaa_id": 504055
   },
@@ -10980,7 +10787,7 @@
     "city": "Little Rock",
     "state": "Arkansas",
     "association": "NAIA",
-    "conference": "Gulf Coast Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://philanderathletics.com/",
     "ncaa_id": 504115
   },
@@ -10988,8 +10795,8 @@
     "name": "Point Park University",
     "city": "Pittsburgh",
     "state": "Pennsylvania",
-    "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "association": "NCAA DII",
+    "conference": "Mountain East Conference",
     "url": "https://pointpark.edu/athletics",
     "ncaa_id": 30268
   },
@@ -10998,19 +10805,10 @@
     "city": "East Point",
     "state": "Georgia",
     "association": "NAIA",
-    "conference": "Appalachian Athletic Conference",
+    "conference": "Southern States Athletic Conference",
     "url": "https://skyhawkathletics.com/",
     "favicon_url": "https://skyhawkathletics.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 500270
-  },
-  {
-    "name": "Providence Christian College",
-    "city": "Pasadena",
-    "state": "California",
-    "association": "NAIA",
-    "conference": "California Pacific Conference",
-    "url": "https://www.seabeggars.com/",
-    "ncaa_id": 506493
   },
   {
     "name": "Reinhardt University",
@@ -11022,20 +10820,11 @@
     "ncaa_id": 506141
   },
   {
-    "name": "Robert Morris University",
-    "city": "Chicago",
-    "state": "Illinois",
-    "association": "NAIA",
-    "conference": "Horizon League",
-    "url": "https://rmueagles.com/",
-    "ncaa_id": 579
-  },
-  {
     "name": "Rochester Christian University",
     "city": "Rochester",
     "state": "Michigan",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Wolverine-Hoosier Athletic Conference",
     "url": "https://rcuwarriors.com/",
     "ncaa_id": 503129
   },
@@ -11052,8 +10841,8 @@
     "name": "Roosevelt University",
     "city": "Chicago",
     "state": "Illinois",
-    "association": "NAIA",
-    "conference": "Chicagoland Collegiate Athletic Conference",
+    "association": "NCAA DII",
+    "conference": "Great Lakes Intercollegiate Athletic Conference",
     "url": "https://rooseveltlakers.com/",
     "ncaa_id": 2807
   },
@@ -11065,15 +10854,6 @@
     "conference": "Chicagoland Collegiate Athletic Conference",
     "url": "https://sxucougars.com/",
     "ncaa_id": 504660
-  },
-  {
-    "name": "San Diego Christian College",
-    "city": "El Cajon",
-    "state": "California",
-    "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
-    "url": "https://sdcchawks.com/",
-    "ncaa_id": 502122
   },
   {
     "name": "Savannah College of Art and Design",
@@ -11097,29 +10877,10 @@
     "name": "Shawnee State University",
     "city": "Portsmouth",
     "state": "Ohio",
-    "association": "NAIA",
-    "conference": "Mid-South Conference",
+    "association": "NCAA DII",
+    "conference": "Mountain East Conference",
     "url": "https://ssubears.com/",
     "ncaa_id": 504767
-  },
-  {
-    "name": "Siena Heights University",
-    "city": "Adrian",
-    "state": "Michigan",
-    "association": "NAIA",
-    "conference": "Wolverine-Hoosier Athletic Conference",
-    "url": "https://shusaints.com/",
-    "favicon_url": "https://shusaints.com/favicons/favicon-32x32.png",
-    "ncaa_id": 504800
-  },
-  {
-    "name": "Sierra Nevada College",
-    "city": "Incline Village",
-    "state": "Nevada",
-    "association": "NAIA",
-    "conference": "California Pacific Conference",
-    "url": "https://athletics.sierracollege.edu/",
-    "ncaa_id": 506497
   },
   {
     "name": "Simpson University",
@@ -11135,7 +10896,7 @@
     "city": "Aliso Viejo",
     "state": "California",
     "association": "NAIA",
-    "conference": "California Pacific Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://soka.edu/athletics/",
     "ncaa_id": 506364
   },
@@ -11162,7 +10923,7 @@
     "city": "New Orleans",
     "state": "Louisiana",
     "association": "NAIA",
-    "conference": "Gulf Coast Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://sunoathletics.com/",
     "favicon_url": "https://sunoathletics.com/assets/favicons/favicon-48x48.png",
     "ncaa_id": 504980
@@ -11208,7 +10969,7 @@
     "city": "Davenport",
     "state": "Iowa",
     "association": "NAIA",
-    "conference": "Chicagoland Collegiate Athletic Conference",
+    "conference": "Heart of America Athletic Conference",
     "url": "https://saubees.com/",
     "favicon_url": "https://saubees.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 506002
@@ -11264,7 +11025,7 @@
     "city": "Tuscaloosa",
     "state": "Alabama",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "HBCU Athletic Conference",
     "url": "https://gostillman.com/",
     "ncaa_id": 506508
   },
@@ -11272,8 +11033,8 @@
     "name": "SUNY Delhi",
     "city": "Delhi",
     "state": "New York",
-    "association": "NAIA",
-    "conference": "Independent",
+    "association": "NCAA DIII",
+    "conference": "State University of New York Athletic Conference",
     "url": "https://delhibroncos.com/landing/index",
     "ncaa_id": 30225
   },
@@ -11291,7 +11052,7 @@
     "city": "Talladega",
     "state": "Alabama",
     "association": "NAIA",
-    "conference": "Gulf Coast Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://talladegatornadoes.com/",
     "ncaa_id": 505160
   },
@@ -11355,7 +11116,7 @@
     "city": "Santa Clarita",
     "state": "California",
     "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "conference": "Great Southwest Athletic Conference",
     "url": "https://masters.edu/athletics/",
     "ncaa_id": 503033
   },
@@ -11373,29 +11134,10 @@
     "city": "Tougaloo",
     "state": "Mississippi",
     "association": "NAIA",
-    "conference": "Gulf Coast Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://tougaloobulldogs.com/",
     "favicon_url": "https://tougaloobulldogs.com/favicon.ico",
     "ncaa_id": 505310
-  },
-  {
-    "name": "Trinity Christian College",
-    "city": "Palos Heights",
-    "state": "Illinois",
-    "association": "NAIA",
-    "conference": "Chicagoland Collegiate Athletic Conference",
-    "url": "https://athletics.trnty.edu/",
-    "favicon_url": "https://athletics.trnty.edu/favicon.ico",
-    "ncaa_id": 505350
-  },
-  {
-    "name": "Trinity International University",
-    "city": "Deerfield",
-    "state": "Illinois",
-    "association": "NAIA",
-    "conference": "Chicagoland Collegiate Athletic Conference",
-    "url": "https://tiutrojans.com/",
-    "ncaa_id": 506107
   },
   {
     "name": "Truett McConnell University",
@@ -11420,7 +11162,7 @@
     "city": "Vancouver",
     "state": "British Columbia",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Cascade Collegiate Conference",
     "url": "https://gothunderbirds.ca/",
     "ncaa_id": 506196
   },
@@ -11428,7 +11170,7 @@
     "name": "University of California Merced",
     "city": "Merced",
     "state": "California",
-    "association": "NAIA",
+    "association": "NCAA DII",
     "conference": "California Collegiate Athletic Association",
     "url": "https://ucmercedbobcats.com/",
     "ncaa_id": 30266
@@ -11447,7 +11189,7 @@
     "name": "University of Jamestown",
     "city": "Jamestown",
     "state": "North Dakota",
-    "association": "NAIA",
+    "association": "NCAA DII",
     "conference": "Northern Sun Intercollegiate Conference",
     "url": "https://jimmiepride.com/",
     "ncaa_id": 30267
@@ -11494,7 +11236,7 @@
     "city": "Pikeville",
     "state": "Kentucky",
     "association": "NAIA",
-    "conference": "Mid-South Conference",
+    "conference": "Appalachian Athletic Conference",
     "url": "https://upikebears.com/",
     "ncaa_id": 504135
   },
@@ -11512,7 +11254,7 @@
     "city": "Rio Grande",
     "state": "Ohio",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://rioredstorm.com/",
     "favicon_url": "https://rioredstorm.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 504350
@@ -11549,7 +11291,7 @@
     "name": "University of South Carolina Beaufort",
     "city": "Beaufort",
     "state": "South Carolina",
-    "association": "NAIA",
+    "association": "NCAA DII",
     "conference": "Peach Belt Conference",
     "url": "https://uscbathletics.com/",
     "ncaa_id": 30259
@@ -11567,8 +11309,8 @@
     "name": "University of St. Thomas",
     "city": "Houston",
     "state": "Texas",
-    "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "association": "NCAA DIII",
+    "conference": "Southern Collegiate Athletic Conference",
     "url": "https://ustcelts.com/",
     "ncaa_id": 620
   },
@@ -11604,7 +11346,7 @@
     "city": "Valley City",
     "state": "North Dakota",
     "association": "NAIA",
-    "conference": "North Star Athletic Association",
+    "conference": "Frontier Conference",
     "url": "https://vcsuvikings.com/",
     "ncaa_id": 506055
   },
@@ -11631,7 +11373,7 @@
     "city": "Denmark",
     "state": "South Carolina",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "HBCU Athletic Conference",
     "url": "https://voorhees.edu/athletics/",
     "ncaa_id": 505535
   },
@@ -11704,7 +11446,7 @@
     "city": "Montgomery",
     "state": "West Virginia",
     "association": "NAIA",
-    "conference": "Kentucky Intercollegiate Athletic Conference",
+    "conference": "River States Conference",
     "url": "https://goldenbearathletics.com/",
     "ncaa_id": 768
   },
@@ -11722,16 +11464,16 @@
     "city": "Wilberforce",
     "state": "Ohio",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "HBCU Athletic Conference",
     "url": "https://www.wilberforceathletics.com/",
     "ncaa_id": 505825
   },
   {
-    "name": "Wiley College",
+    "name": "Wiley University",
     "city": "Marshall",
     "state": "Texas",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "HBCU Athletic Conference",
     "url": "https://wileyathletics.com/",
     "favicon_url": "https://wileyathletics.com/assets/favicons/favicon-32x32.png",
     "ncaa_id": 500077
@@ -11746,11 +11488,11 @@
     "ncaa_id": 505850
   },
   {
-    "name": "William Jessup University",
+    "name": "Jessup University",
     "city": "Rocklin",
     "state": "California",
-    "association": "NAIA",
-    "conference": "Golden State Athletic Conference",
+    "association": "NCAA DII",
+    "conference": "Pacific West Conference",
     "url": "https://jessupathletics.com/",
     "ncaa_id": 30262
   },
@@ -11768,7 +11510,7 @@
     "city": "Fulton",
     "state": "Missouri",
     "association": "NAIA",
-    "conference": "American Midwest Conference",
+    "conference": "Heart of America Athletic Conference",
     "url": "https://wwuowls.com/",
     "ncaa_id": 506076
   },
@@ -11787,16 +11529,16 @@
     "city": "New Orleans",
     "state": "Louisiana",
     "association": "NAIA",
-    "conference": "Red River Athletic Conference",
+    "conference": "Southern States Athletic Conference",
     "url": "https://xulagold.com/",
     "ncaa_id": 506000
   },
   {
-    "name": "York College",
+    "name": "York University",
     "city": "York",
     "state": "Nebraska",
     "association": "NAIA",
-    "conference": "Independent",
+    "conference": "Kansas Collegiate Athletic Conference",
     "url": "https://yorkpanthers.com/",
     "ncaa_id": 815
   },
@@ -11804,7 +11546,7 @@
     "name": "Belhaven University",
     "city": "Jackson",
     "state": "Mississippi",
-    "association": "NAIA",
+    "association": "NCAA DIII",
     "conference": "Collegiate Conference of the South",
     "url": "https://blazers.belhaven.edu/",
     "ncaa_id": 30197
