@@ -8,7 +8,7 @@ A searchable directory of 1,300+ college athletics websites across NCAA Division
 - **Filter** by state, association (NCAA DI/DII/DIII, NAIA), and conference
 - **1,319 schools** with direct links to their athletics websites
 - **Chrome extension** for searching from your browser toolbar
-- **Report an issue** form — submissions create GitHub Issues via a Cloudflare Worker
+- **Report an issue** form — submissions go to the [Feedback](https://feedback.chrissabato.com/docs.php) dashboard
 
 ## Project Structure
 
@@ -25,7 +25,7 @@ A searchable directory of 1,300+ college athletics websites across NCAA Division
 │   ├── popup.html / popup.js / popup.css
 │   └── icons/
 │
-├── worker/                     # Cloudflare Worker — proxies form submissions to GitHub Issues
+├── worker/                     # Retired Cloudflare Worker — formerly sent form submissions to GitHub Issues
 │   ├── index.js
 │   └── wrangler.toml
 │
@@ -65,17 +65,9 @@ node check-urls.js
 
 Requires the `gh` CLI to be authenticated.
 
-## Issue Submission (Cloudflare Worker)
+## Issue Submission
 
-The "Report an Issue" form on the site posts to a Cloudflare Worker at `athletics-issues.chris-sabato.workers.dev`, which creates a GitHub Issue using a stored secret token. The token is never exposed client-side.
-
-To deploy the worker:
-
-```bash
-cd worker
-wrangler secret put GITHUB_TOKEN
-wrangler deploy
-```
+The "Report an Issue" form posts to the [Feedback API](https://feedback.chrissabato.com/docs.php) under the app slug `directory`. The form gets a short-lived token when it opens, so there are no secrets to store or rotate here. Reports are triaged in the [Feedback dashboard](https://feedback.chrissabato.com/admin/).
 
 ## Deployment
 

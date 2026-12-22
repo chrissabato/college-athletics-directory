@@ -361,7 +361,10 @@ async function init() {
 document.addEventListener("DOMContentLoaded", init);
 
 // ── Correction Modal ───────────────────────────────────────────────────────
-const WORKER_URL = "https://athletics-issues.chris-sabato.workers.dev";
+const FEEDBACK_API = "https://feedback.chrissabato.com/api.php";
+const FEEDBACK_APP = "directory";
+const TOKEN_MIN_AGE_MS = 3500;            // server rejects tokens under 3 seconds old
+const TOKEN_MAX_AGE_MS = 110 * 60 * 1000; // server expires tokens after 2 hours
 
 const modal          = document.getElementById("correction-modal");
 const modalClose     = document.getElementById("modal-close");
@@ -475,6 +478,7 @@ function openModal(schoolName) {
     const school = SCHOOLS.find(s => s.name === schoolName);
     if (school) populateSchoolFields(school);
   }
+  prepareFeedbackToken().catch(() => {}); // retried on submit
   modal.hidden = false;
   document.body.style.overflow = "hidden";
   setTimeout(() => schoolField.focus(), 50);
@@ -520,44 +524,99 @@ extModalClose.addEventListener("click", closeExtModal);
 extModal.addEventListener("click", e => { if (e.target === extModal) closeExtModal(); });
 
 // ── Form submission ────────────────────────────────────────────────────────
+let feedbackToken = null; // { value, issuedAt }
+let tokenRequest = null;
+
+function storeFeedbackToken(value) {
+  feedbackToken = { value, issuedAt: Date.now() };
+}
+
+// Fetches a token unless a usable one is already held or on its way.
+function prepareFeedbackToken() {
+  if (feedbackToken && Date.now() - feedbackToken.issuedAt < TOKEN_MAX_AGE_MS) return Promise.resolve();
+  if (!tokenRequest) {
+    tokenRequest = fetch(`${FEEDBACK_API}?action=config&app=${FEEDBACK_APP}`)
+      .then(res => res.json())
+      .then(json => {
+        if (!json.ok) throw new Error(json.error);
+        storeFeedbackToken(json.token);
+      })
+      .finally(() => { tokenRequest = null; });
+  }
+  return tokenRequest;
+}
+
+function buildReport() {
+  const school = schoolField.value.trim();
+  const details = document.getElementById("field-details").value.trim();
+  const lines = [`School: ${school}`];
+  const changes = {};
+
+  if (!schoolDataFields.hidden) {
+    const unchanged = [];
+    const changed = [];
+    [["Association", "association"], ["Conference", "conference"], ["City", "city"], ["State", "state"], ["URL", "url"]]
+      .forEach(([label, key]) => {
+        const from = document.getElementById(`orig-${key}`).value.trim();
+        const to = document.getElementById(`field-${key}`).value.trim();
+        if (from !== to) {
+          changes[key] = { from, to };
+          changed.push(`- ${label}: ${from || "(blank)"} → ${to || "(blank)"}`);
+        } else if (to) {
+          unchanged.push(`- ${label}: ${to}`);
+        }
+      });
+    if (changed.length) lines.push("", "Changes:", ...changed);
+    if (unchanged.length) lines.push("", "Unchanged data:", ...unchanged);
+  }
+  if (details) lines.push("", `Details: ${details}`);
+
+  const kind = Object.keys(changes).length ? "Update" : "Report";
+  return {
+    title: `${kind}: ${school}`.slice(0, 200),
+    body: lines.join("\n"),
+    meta: JSON.stringify({ school, changes }),
+  };
+}
+
 corrForm.addEventListener("submit", async e => {
   e.preventDefault();
   const submitBtn = corrForm.querySelector(".submit-btn");
   submitBtn.disabled = true;
   submitBtn.textContent = "Submitting…";
+  formStatus.hidden = true;
 
-  const data = {
-    school:           schoolField.value,
-    association:      document.getElementById("field-association").value,
-    conference:       document.getElementById("field-conference").value,
-    city:             document.getElementById("field-city").value,
-    state:            document.getElementById("field-state").value,
-    url:              document.getElementById("field-url").value,
-    orig_association: document.getElementById("orig-association").value,
-    orig_conference:  document.getElementById("orig-conference").value,
-    orig_city:        document.getElementById("orig-city").value,
-    orig_state:       document.getElementById("orig-state").value,
-    orig_url:         document.getElementById("orig-url").value,
-    details:          document.getElementById("field-details").value,
-  };
-
+  let message = "Something went wrong. Please try again.";
   try {
-    const res = await fetch(WORKER_URL, {
+    const report = buildReport();
+    await prepareFeedbackToken();
+    const wait = TOKEN_MIN_AGE_MS - (Date.now() - feedbackToken.issuedAt);
+    if (wait > 0) await new Promise(resolve => setTimeout(resolve, wait));
+
+    // Form-encoded, so the browser needs no CORS preflight
+    const res = await fetch(FEEDBACK_API, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(data),
+      body: new URLSearchParams({
+        app: FEEDBACK_APP,
+        token: feedbackToken.value,
+        type: "bug",
+        page_url: location.href,
+        ...report,
+      }),
     });
     const json = await res.json();
-    if (res.ok) {
-      closeModal();
-      showToast();
-    } else {
-      throw new Error(json.error || "Unknown error");
+    if (json.token) storeFeedbackToken(json.token);
+    if (!json.ok) {
+      // The API's messages are written for end users
+      message = json.error || Object.values(json.errors || {}).join(" ") || message;
+      throw new Error(message);
     }
+    closeModal();
+    showToast();
   } catch (err) {
     formStatus.hidden = false;
     formStatus.className = "form-status form-status--error";
-    formStatus.textContent = "Something went wrong. Please try again.";
+    formStatus.textContent = message;
   } finally {
     submitBtn.disabled = false;
     submitBtn.textContent = "Submit";
